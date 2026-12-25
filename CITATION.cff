@@ -16,6 +16,7 @@ version: "1.0.0"
 date-released: "2026-12-25"
 url: "https://taza.ae/"
 repository-code: "https://github.com/taza-ae/dubai-metro-gtfs"
+doi: "10.5281/zenodo.25637071"
 keywords:
   - Dubai
   - GTFS

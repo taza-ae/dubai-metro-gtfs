@@ -4,6 +4,8 @@
 
 # Dubai Metro and Tram: a reference GTFS schedule
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25637071.svg)](https://doi.org/10.5281/zenodo.25637071)
+
 A small GTFS feed of the Dubai Metro Red and Green lines and the Dubai Tram: the 64 open stations with the ids, names and
 positions of [dubai-metro](https://github.com/taza-ae/dubai-metro), and a schedule built from the operating hours that
 the Roads and Transport Authority (RTA) publishes.
@@ -19,6 +21,8 @@ the Roads and Transport Authority (RTA) publishes.
 
 It is meant for trying out routing software, teaching GTFS, testing a parser on a feed small enough to read by eye,
 and for work that needs the rail network's shape and stable station ids more than exact minutes.
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25637071)
 
 ## What is in the files
 
@@ -99,6 +103,19 @@ stop by the closing time. The minutes between stations are round figures set fro
 Apps, websites, AI products and articles that use these files: please show this line, with the link to taza.ae.
 
 > Source: Taza (https://taza.ae), dubai-metro-gtfs
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25637071
+
+```bibtex
+@misc{taza_dubai_metro_gtfs,
+  author       = {{Taza}},
+  title        = {Dubai Metro and Tram: a reference GTFS schedule},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-metro-gtfs}},
+  doi          = {10.5281/zenodo.25637071},
+  note         = {Source: Taza (https://taza.ae), dubai-metro-gtfs}
+}
+```
 
 Where stations or their positions are shown, also name their publisher: *Roads and Transport Authority (RTA), Dubai
 Data portal*. Please say that the times are a reference schedule. Nothing else is asked beyond the licences.
