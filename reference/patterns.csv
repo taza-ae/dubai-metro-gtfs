@@ -1,0 +1,179 @@
+pattern_id,route_id,direction_id,trip_headsign,start_offset_min,stop_sequence,stop_id,minutes_from_start
+red-expo-out,MRed,0,Expo 2020,0,1,centrepoint,0
+red-expo-out,MRed,0,Expo 2020,0,2,emirates,4
+red-expo-out,MRed,0,Expo 2020,0,3,airport-terminal-3,6
+red-expo-out,MRed,0,Expo 2020,0,4,airport-terminal-1,8
+red-expo-out,MRed,0,Expo 2020,0,5,al-garhoud,10
+red-expo-out,MRed,0,Expo 2020,0,6,city-centre-deira,12
+red-expo-out,MRed,0,Expo 2020,0,7,al-rigga,14
+red-expo-out,MRed,0,Expo 2020,0,8,union,16
+red-expo-out,MRed,0,Expo 2020,0,9,burjuman,19
+red-expo-out,MRed,0,Expo 2020,0,10,adcb,21
+red-expo-out,MRed,0,Expo 2020,0,11,max,24
+red-expo-out,MRed,0,Expo 2020,0,12,world-trade-centre,26
+red-expo-out,MRed,0,Expo 2020,0,13,emirates-towers,28
+red-expo-out,MRed,0,Expo 2020,0,14,financial-centre,30
+red-expo-out,MRed,0,Expo 2020,0,15,burj-khalifa-dubai-mall,32
+red-expo-out,MRed,0,Expo 2020,0,16,business-bay,34
+red-expo-out,MRed,0,Expo 2020,0,17,garmin,41
+red-expo-out,MRed,0,Expo 2020,0,18,equiti,47
+red-expo-out,MRed,0,Expo 2020,0,19,mall-of-the-emirates,49
+red-expo-out,MRed,0,Expo 2020,0,20,insurancemarket,51
+red-expo-out,MRed,0,Expo 2020,0,21,dubai-internet-city,54
+red-expo-out,MRed,0,Expo 2020,0,22,al-fardan-exchange,57
+red-expo-out,MRed,0,Expo 2020,0,23,sobha-realty,59
+red-expo-out,MRed,0,Expo 2020,0,24,dmcc,61
+red-expo-out,MRed,0,Expo 2020,0,25,national-paints,64
+red-expo-out,MRed,0,Expo 2020,0,26,the-gardens,67
+red-expo-out,MRed,0,Expo 2020,0,27,discovery-gardens,69
+red-expo-out,MRed,0,Expo 2020,0,28,al-furjan,71
+red-expo-out,MRed,0,Expo 2020,0,29,jumeirah-golf-estates,74
+red-expo-out,MRed,0,Expo 2020,0,30,dubai-investment-park,77
+red-expo-out,MRed,0,Expo 2020,0,31,expo-2020,84
+red-expo-in,MRed,1,Centrepoint,0,1,expo-2020,0
+red-expo-in,MRed,1,Centrepoint,0,2,dubai-investment-park,7
+red-expo-in,MRed,1,Centrepoint,0,3,jumeirah-golf-estates,10
+red-expo-in,MRed,1,Centrepoint,0,4,al-furjan,13
+red-expo-in,MRed,1,Centrepoint,0,5,discovery-gardens,15
+red-expo-in,MRed,1,Centrepoint,0,6,the-gardens,17
+red-expo-in,MRed,1,Centrepoint,0,7,national-paints,20
+red-expo-in,MRed,1,Centrepoint,0,8,dmcc,23
+red-expo-in,MRed,1,Centrepoint,0,9,sobha-realty,25
+red-expo-in,MRed,1,Centrepoint,0,10,al-fardan-exchange,27
+red-expo-in,MRed,1,Centrepoint,0,11,dubai-internet-city,30
+red-expo-in,MRed,1,Centrepoint,0,12,insurancemarket,33
+red-expo-in,MRed,1,Centrepoint,0,13,mall-of-the-emirates,35
+red-expo-in,MRed,1,Centrepoint,0,14,equiti,37
+red-expo-in,MRed,1,Centrepoint,0,15,garmin,43
+red-expo-in,MRed,1,Centrepoint,0,16,business-bay,50
+red-expo-in,MRed,1,Centrepoint,0,17,burj-khalifa-dubai-mall,52
+red-expo-in,MRed,1,Centrepoint,0,18,financial-centre,54
+red-expo-in,MRed,1,Centrepoint,0,19,emirates-towers,56
+red-expo-in,MRed,1,Centrepoint,0,20,world-trade-centre,58
+red-expo-in,MRed,1,Centrepoint,0,21,max,60
+red-expo-in,MRed,1,Centrepoint,0,22,adcb,63
+red-expo-in,MRed,1,Centrepoint,0,23,burjuman,65
+red-expo-in,MRed,1,Centrepoint,0,24,union,68
+red-expo-in,MRed,1,Centrepoint,0,25,al-rigga,70
+red-expo-in,MRed,1,Centrepoint,0,26,city-centre-deira,72
+red-expo-in,MRed,1,Centrepoint,0,27,al-garhoud,74
+red-expo-in,MRed,1,Centrepoint,0,28,airport-terminal-1,76
+red-expo-in,MRed,1,Centrepoint,0,29,airport-terminal-3,78
+red-expo-in,MRed,1,Centrepoint,0,30,emirates,80
+red-expo-in,MRed,1,Centrepoint,0,31,centrepoint,84
+red-life-out,MRed,0,Life Pharmacy,5,1,centrepoint,0
+red-life-out,MRed,0,Life Pharmacy,5,2,emirates,4
+red-life-out,MRed,0,Life Pharmacy,5,3,airport-terminal-3,6
+red-life-out,MRed,0,Life Pharmacy,5,4,airport-terminal-1,8
+red-life-out,MRed,0,Life Pharmacy,5,5,al-garhoud,10
+red-life-out,MRed,0,Life Pharmacy,5,6,city-centre-deira,12
+red-life-out,MRed,0,Life Pharmacy,5,7,al-rigga,14
+red-life-out,MRed,0,Life Pharmacy,5,8,union,16
+red-life-out,MRed,0,Life Pharmacy,5,9,burjuman,19
+red-life-out,MRed,0,Life Pharmacy,5,10,adcb,21
+red-life-out,MRed,0,Life Pharmacy,5,11,max,24
+red-life-out,MRed,0,Life Pharmacy,5,12,world-trade-centre,26
+red-life-out,MRed,0,Life Pharmacy,5,13,emirates-towers,28
+red-life-out,MRed,0,Life Pharmacy,5,14,financial-centre,30
+red-life-out,MRed,0,Life Pharmacy,5,15,burj-khalifa-dubai-mall,32
+red-life-out,MRed,0,Life Pharmacy,5,16,business-bay,34
+red-life-out,MRed,0,Life Pharmacy,5,17,garmin,41
+red-life-out,MRed,0,Life Pharmacy,5,18,equiti,47
+red-life-out,MRed,0,Life Pharmacy,5,19,mall-of-the-emirates,49
+red-life-out,MRed,0,Life Pharmacy,5,20,insurancemarket,51
+red-life-out,MRed,0,Life Pharmacy,5,21,dubai-internet-city,54
+red-life-out,MRed,0,Life Pharmacy,5,22,al-fardan-exchange,57
+red-life-out,MRed,0,Life Pharmacy,5,23,sobha-realty,59
+red-life-out,MRed,0,Life Pharmacy,5,24,dmcc,61
+red-life-out,MRed,0,Life Pharmacy,5,25,national-paints,64
+red-life-out,MRed,0,Life Pharmacy,5,26,ibn-battuta,67
+red-life-out,MRed,0,Life Pharmacy,5,27,energy,71
+red-life-out,MRed,0,Life Pharmacy,5,28,danube,75
+red-life-out,MRed,0,Life Pharmacy,5,29,life-pharmacy,79
+red-life-in,MRed,1,Centrepoint,5,1,life-pharmacy,0
+red-life-in,MRed,1,Centrepoint,5,2,danube,4
+red-life-in,MRed,1,Centrepoint,5,3,energy,8
+red-life-in,MRed,1,Centrepoint,5,4,ibn-battuta,12
+red-life-in,MRed,1,Centrepoint,5,5,national-paints,15
+red-life-in,MRed,1,Centrepoint,5,6,dmcc,18
+red-life-in,MRed,1,Centrepoint,5,7,sobha-realty,20
+red-life-in,MRed,1,Centrepoint,5,8,al-fardan-exchange,22
+red-life-in,MRed,1,Centrepoint,5,9,dubai-internet-city,25
+red-life-in,MRed,1,Centrepoint,5,10,insurancemarket,28
+red-life-in,MRed,1,Centrepoint,5,11,mall-of-the-emirates,30
+red-life-in,MRed,1,Centrepoint,5,12,equiti,32
+red-life-in,MRed,1,Centrepoint,5,13,garmin,38
+red-life-in,MRed,1,Centrepoint,5,14,business-bay,45
+red-life-in,MRed,1,Centrepoint,5,15,burj-khalifa-dubai-mall,47
+red-life-in,MRed,1,Centrepoint,5,16,financial-centre,49
+red-life-in,MRed,1,Centrepoint,5,17,emirates-towers,51
+red-life-in,MRed,1,Centrepoint,5,18,world-trade-centre,53
+red-life-in,MRed,1,Centrepoint,5,19,max,55
+red-life-in,MRed,1,Centrepoint,5,20,adcb,58
+red-life-in,MRed,1,Centrepoint,5,21,burjuman,60
+red-life-in,MRed,1,Centrepoint,5,22,union,63
+red-life-in,MRed,1,Centrepoint,5,23,al-rigga,65
+red-life-in,MRed,1,Centrepoint,5,24,city-centre-deira,67
+red-life-in,MRed,1,Centrepoint,5,25,al-garhoud,69
+red-life-in,MRed,1,Centrepoint,5,26,airport-terminal-1,71
+red-life-in,MRed,1,Centrepoint,5,27,airport-terminal-3,73
+red-life-in,MRed,1,Centrepoint,5,28,emirates,75
+red-life-in,MRed,1,Centrepoint,5,29,centrepoint,79
+green-out,MGrn,0,Creek,0,1,e-and,0
+green-out,MGrn,0,Creek,0,2,al-qusais,3
+green-out,MGrn,0,Creek,0,3,dubai-airport-free-zone,6
+green-out,MGrn,0,Creek,0,4,al-nahda,8
+green-out,MGrn,0,Creek,0,5,stadium,10
+green-out,MGrn,0,Creek,0,6,al-qiyadah,12
+green-out,MGrn,0,Creek,0,7,abu-hail,14
+green-out,MGrn,0,Creek,0,8,abu-baker-al-siddique,17
+green-out,MGrn,0,Creek,0,9,salah-al-din,19
+green-out,MGrn,0,Creek,0,10,union,21
+green-out,MGrn,0,Creek,0,11,baniyas-square,23
+green-out,MGrn,0,Creek,0,12,gold-souq,25
+green-out,MGrn,0,Creek,0,13,al-ras,27
+green-out,MGrn,0,Creek,0,14,al-ghubaiba,29
+green-out,MGrn,0,Creek,0,15,sharaf-dg,31
+green-out,MGrn,0,Creek,0,16,burjuman,33
+green-out,MGrn,0,Creek,0,17,oud-metha,36
+green-out,MGrn,0,Creek,0,18,dubai-healthcare-city,39
+green-out,MGrn,0,Creek,0,19,al-jadaf,41
+green-out,MGrn,0,Creek,0,20,creek,43
+green-in,MGrn,1,e&,0,1,creek,0
+green-in,MGrn,1,e&,0,2,al-jadaf,2
+green-in,MGrn,1,e&,0,3,dubai-healthcare-city,4
+green-in,MGrn,1,e&,0,4,oud-metha,7
+green-in,MGrn,1,e&,0,5,burjuman,10
+green-in,MGrn,1,e&,0,6,sharaf-dg,12
+green-in,MGrn,1,e&,0,7,al-ghubaiba,14
+green-in,MGrn,1,e&,0,8,al-ras,16
+green-in,MGrn,1,e&,0,9,gold-souq,18
+green-in,MGrn,1,e&,0,10,baniyas-square,20
+green-in,MGrn,1,e&,0,11,union,22
+green-in,MGrn,1,e&,0,12,salah-al-din,24
+green-in,MGrn,1,e&,0,13,abu-baker-al-siddique,26
+green-in,MGrn,1,e&,0,14,abu-hail,29
+green-in,MGrn,1,e&,0,15,al-qiyadah,31
+green-in,MGrn,1,e&,0,16,stadium,33
+green-in,MGrn,1,e&,0,17,al-nahda,35
+green-in,MGrn,1,e&,0,18,dubai-airport-free-zone,37
+green-in,MGrn,1,e&,0,19,al-qusais,40
+green-in,MGrn,1,e&,0,20,e-and,43
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,1,tram-al-sufouh,0
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,2,tram-knowledge-village,2
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,3,tram-palm-jumeirah,6
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,4,tram-media-city,8
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,5,tram-mina-seyahi,10
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,6,tram-marina-towers,12
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,7,tram-dubai-marina,15
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,8,tram-jbr-1,19
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,9,tram-jbr-2,23
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,10,tram-jumeirah-lakes-towers,26
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,11,tram-dubai-marina-mall,29
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,12,tram-dubai-marina,32
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,13,tram-marina-towers,35
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,14,tram-mina-seyahi,37
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,15,tram-media-city,39
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,16,tram-palm-jumeirah,41
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,17,tram-knowledge-village,45
+tram-loop,T1,0,Jumeirah Beach Residence loop,0,18,tram-al-sufouh,47

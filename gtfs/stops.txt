@@ -1,65 +1,65 @@
-stop_id,stop_name,stop_lat,stop_lon,location_type,stop_url
-abu-baker-al-siddique,Abu Baker Al Siddique,25.270886,55.332847,0,https://taza.ae/open-data/dubai-metro/#abu-baker-al-siddique
-abu-hail,Abu Hail,25.275317,55.346379,0,https://taza.ae/open-data/dubai-metro/#abu-hail
-adcb,ADCB,25.244761,55.298281,0,https://taza.ae/open-data/dubai-metro/#adcb
-airport-terminal-1,Airport Terminal 1,25.248285,55.352644,0,https://taza.ae/open-data/dubai-metro/#airport-terminal-1
-airport-terminal-3,Airport Terminal 3,25.245160,55.359393,0,https://taza.ae/open-data/dubai-metro/#airport-terminal-3
-al-fardan-exchange,Al Fardan Exchange,25.088833,55.157952,0,https://taza.ae/open-data/dubai-metro/#al-fardan-exchange
-al-furjan,Al Furjan,25.030414,55.152194,0,https://taza.ae/open-data/dubai-metro/#al-furjan
-al-garhoud,Al Garhoud,25.249473,55.339944,0,https://taza.ae/open-data/dubai-metro/#al-garhoud
-al-ghubaiba,Al Ghubaiba,25.265350,55.289172,0,https://taza.ae/open-data/dubai-metro/#al-ghubaiba
-al-jadaf,Al Jadaf,25.225140,55.333428,0,https://taza.ae/open-data/dubai-metro/#al-jadaf
-al-nahda,Al Nahda,25.273273,55.369471,0,https://taza.ae/open-data/dubai-metro/#al-nahda
-al-qiyadah,Al Qiyadah,25.277885,55.352927,0,https://taza.ae/open-data/dubai-metro/#al-qiyadah
-al-qusais,Al Qusais,25.262566,55.387674,0,https://taza.ae/open-data/dubai-metro/#al-qusais
-al-ras,Al Ras,25.268723,55.293836,0,https://taza.ae/open-data/dubai-metro/#al-ras
-al-rigga,Al Rigga,25.263194,55.324156,0,https://taza.ae/open-data/dubai-metro/#al-rigga
-baniyas-square,Baniyas Square,25.268924,55.307452,0,https://taza.ae/open-data/dubai-metro/#baniyas-square
-burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,25.201349,55.269410,0,https://taza.ae/open-data/dubai-metro/#burj-khalifa-dubai-mall
-burjuman,BurJuman,25.254986,55.304256,0,https://taza.ae/open-data/dubai-metro/#burjuman
-business-bay,Business Bay,25.191356,55.260437,0,https://taza.ae/open-data/dubai-metro/#business-bay
-centrepoint,Centrepoint,25.230116,55.391540,0,https://taza.ae/open-data/dubai-metro/#centrepoint
-city-centre-deira,City Centre Deira,25.254258,55.330291,0,https://taza.ae/open-data/dubai-metro/#city-centre-deira
-creek,Creek,25.218961,55.338915,0,https://taza.ae/open-data/dubai-metro/#creek
-danube,Danube,25.000919,55.095596,0,https://taza.ae/open-data/dubai-metro/#danube
-discovery-gardens,Discovery Gardens,25.035209,55.145360,0,https://taza.ae/open-data/dubai-metro/#discovery-gardens
-dmcc,DMCC,25.071278,55.139096,0,https://taza.ae/open-data/dubai-metro/#dmcc
-dubai-airport-free-zone,Dubai Airport Free Zone,25.269878,55.375218,0,https://taza.ae/open-data/dubai-metro/#dubai-airport-free-zone
-dubai-healthcare-city,Dubai Healthcare City,25.230895,55.322764,0,https://taza.ae/open-data/dubai-metro/#dubai-healthcare-city
-dubai-internet-city,Dubai Internet City,25.101828,55.173662,0,https://taza.ae/open-data/dubai-metro/#dubai-internet-city
-dubai-investment-park,Dubai Investment Park,25.005553,55.155698,0,https://taza.ae/open-data/dubai-metro/#dubai-investment-park
-e-and,e&,25.254842,55.400992,0,https://taza.ae/open-data/dubai-metro/#e-and
-emirates,Emirates,25.241124,55.365665,0,https://taza.ae/open-data/dubai-metro/#emirates
-emirates-towers,Emirates Towers,25.217178,55.279792,0,https://taza.ae/open-data/dubai-metro/#emirates-towers
-energy,Energy,25.026132,55.101155,0,https://taza.ae/open-data/dubai-metro/#energy
-equiti,Equiti,25.126469,55.207479,0,https://taza.ae/open-data/dubai-metro/#equiti
-expo-2020,EXPO 2020,24.963531,55.146054,0,https://taza.ae/open-data/dubai-metro/#expo-2020
-financial-centre,Financial Centre,25.210956,55.275493,0,https://taza.ae/open-data/dubai-metro/#financial-centre
-garmin,GARMIN,25.155246,55.228303,0,https://taza.ae/open-data/dubai-metro/#garmin
-gold-souq,Gold Souq,25.275978,55.301553,0,https://taza.ae/open-data/dubai-metro/#gold-souq
-ibn-battuta,Ibn Battuta,25.046572,55.117329,0,https://taza.ae/open-data/dubai-metro/#ibn-battuta
-insurancemarket,InsuranceMarket,25.114533,55.190516,0,https://taza.ae/open-data/dubai-metro/#insurancemarket
-jumeirah-golf-estates,Jumeirah Golf Estates,25.017758,55.163294,0,https://taza.ae/open-data/dubai-metro/#jumeirah-golf-estates
-life-pharmacy,Life Pharmacy,24.977228,55.090897,0,https://taza.ae/open-data/dubai-metro/#life-pharmacy
-mall-of-the-emirates,Mall of the Emirates,25.120499,55.199369,0,https://taza.ae/open-data/dubai-metro/#mall-of-the-emirates
-max,Max,25.232984,55.291774,0,https://taza.ae/open-data/dubai-metro/#max
-national-paints,National Paints,25.057602,55.127103,0,https://taza.ae/open-data/dubai-metro/#national-paints
-oud-metha,Oud Metha,25.244051,55.315825,0,https://taza.ae/open-data/dubai-metro/#oud-metha
-salah-al-din,Salah Al Din,25.270393,55.321053,0,https://taza.ae/open-data/dubai-metro/#salah-al-din
-sharaf-dg,Sharaf DG,25.258446,55.297374,0,https://taza.ae/open-data/dubai-metro/#sharaf-dg
-sobha-realty,Sobha Realty,25.080290,55.148047,0,https://taza.ae/open-data/dubai-metro/#sobha-realty
-stadium,Stadium,25.277716,55.361783,0,https://taza.ae/open-data/dubai-metro/#stadium
-the-gardens,The Gardens,25.043523,55.135176,0,https://taza.ae/open-data/dubai-metro/#the-gardens
-tram-al-sufouh,Al Sufouh,25.107988,55.164915,0,https://taza.ae/open-data/dubai-metro/#tram-al-sufouh
-tram-dubai-marina,Dubai Marina,25.081142,55.147312,0,https://taza.ae/open-data/dubai-metro/#tram-dubai-marina
-tram-dubai-marina-mall,Dubai Marina Mall,25.076329,55.142032,0,https://taza.ae/open-data/dubai-metro/#tram-dubai-marina-mall
-tram-jbr-1,Jumeirah Beach Residence 1,25.079727,55.138220,0,https://taza.ae/open-data/dubai-metro/#tram-jbr-1
-tram-jbr-2,Jumeirah Beach Residence 2,25.073707,55.132253,0,https://taza.ae/open-data/dubai-metro/#tram-jbr-2
-tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,25.071895,55.138089,0,https://taza.ae/open-data/dubai-metro/#tram-jumeirah-lakes-towers
-tram-knowledge-village,Knowledge Village,25.104238,55.161485,0,https://taza.ae/open-data/dubai-metro/#tram-knowledge-village
-tram-marina-towers,Marina Towers,25.086761,55.149946,0,https://taza.ae/open-data/dubai-metro/#tram-marina-towers
-tram-media-city,Media City,25.094635,55.151966,0,https://taza.ae/open-data/dubai-metro/#tram-media-city
-tram-mina-seyahi,Mina Seyahi,25.091083,55.148556,0,https://taza.ae/open-data/dubai-metro/#tram-mina-seyahi
-tram-palm-jumeirah,Palm Jumeirah,25.098318,55.155713,0,https://taza.ae/open-data/dubai-metro/#tram-palm-jumeirah
-union,Union,25.266211,55.313764,0,https://taza.ae/open-data/dubai-metro/#union
-world-trade-centre,World Trade Centre,25.225489,55.285489,0,https://taza.ae/open-data/dubai-metro/#world-trade-centre
+stop_id,stop_name,stop_lat,stop_lon,location_type
+abu-baker-al-siddique,Abu Baker Al Siddique,25.270886,55.332847,0
+abu-hail,Abu Hail,25.275317,55.346379,0
+adcb,ADCB,25.244761,55.298281,0
+airport-terminal-1,Airport Terminal 1,25.248285,55.352644,0
+airport-terminal-3,Airport Terminal 3,25.245160,55.359393,0
+al-fardan-exchange,Al Fardan Exchange,25.088833,55.157952,0
+al-furjan,Al Furjan,25.030414,55.152194,0
+al-garhoud,Al Garhoud,25.249473,55.339944,0
+al-ghubaiba,Al Ghubaiba,25.265350,55.289172,0
+al-jadaf,Al Jadaf,25.225140,55.333428,0
+al-nahda,Al Nahda,25.273273,55.369471,0
+al-qiyadah,Al Qiyadah,25.277885,55.352927,0
+al-qusais,Al Qusais,25.262566,55.387674,0
+al-ras,Al Ras,25.268723,55.293836,0
+al-rigga,Al Rigga,25.263194,55.324156,0
+baniyas-square,Baniyas Square,25.268924,55.307452,0
+burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,25.201349,55.269410,0
+burjuman,BurJuman,25.254986,55.304256,0
+business-bay,Business Bay,25.191356,55.260437,0
+centrepoint,Centrepoint,25.230116,55.391540,0
+city-centre-deira,City Centre Deira,25.254258,55.330291,0
+creek,Creek,25.218961,55.338915,0
+danube,Danube,25.000919,55.095596,0
+discovery-gardens,Discovery Gardens,25.035209,55.145360,0
+dmcc,DMCC,25.071278,55.139096,0
+dubai-airport-free-zone,Dubai Airport Free Zone,25.269878,55.375218,0
+dubai-healthcare-city,Dubai Healthcare City,25.230895,55.322764,0
+dubai-internet-city,Dubai Internet City,25.101828,55.173662,0
+dubai-investment-park,Dubai Investment Park,25.005553,55.155698,0
+e-and,e&,25.254842,55.400992,0
+emirates,Emirates,25.241124,55.365665,0
+emirates-towers,Emirates Towers,25.217178,55.279792,0
+energy,Energy,25.026132,55.101155,0
+equiti,Equiti,25.126469,55.207479,0
+expo-2020,EXPO 2020,24.963531,55.146054,0
+financial-centre,Financial Centre,25.210956,55.275493,0
+garmin,GARMIN,25.155246,55.228303,0
+gold-souq,Gold Souq,25.275978,55.301553,0
+ibn-battuta,Ibn Battuta,25.046572,55.117329,0
+insurancemarket,InsuranceMarket,25.114533,55.190516,0
+jumeirah-golf-estates,Jumeirah Golf Estates,25.017758,55.163294,0
+life-pharmacy,Life Pharmacy,24.977228,55.090897,0
+mall-of-the-emirates,Mall of the Emirates,25.120499,55.199369,0
+max,Max,25.232984,55.291774,0
+national-paints,National Paints,25.057602,55.127103,0
+oud-metha,Oud Metha,25.244051,55.315825,0
+salah-al-din,Salah Al Din,25.270393,55.321053,0
+sharaf-dg,Sharaf DG,25.258446,55.297374,0
+sobha-realty,Sobha Realty,25.080290,55.148047,0
+stadium,Stadium,25.277716,55.361783,0
+the-gardens,The Gardens,25.043523,55.135176,0
+tram-al-sufouh,Al Sufouh,25.107988,55.164915,0
+tram-dubai-marina,Dubai Marina,25.081142,55.147312,0
+tram-dubai-marina-mall,Dubai Marina Mall,25.076329,55.142032,0
+tram-jbr-1,Jumeirah Beach Residence 1,25.079727,55.138220,0
+tram-jbr-2,Jumeirah Beach Residence 2,25.073707,55.132253,0
+tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,25.071895,55.138089,0
+tram-knowledge-village,Knowledge Village,25.104238,55.161485,0
+tram-marina-towers,Marina Towers,25.086761,55.149946,0
+tram-media-city,Media City,25.094635,55.151966,0
+tram-mina-seyahi,Mina Seyahi,25.091083,55.148556,0
+tram-palm-jumeirah,Palm Jumeirah,25.098318,55.155713,0
+union,Union,25.266211,55.313764,0
+world-trade-centre,World Trade Centre,25.225489,55.285489,0

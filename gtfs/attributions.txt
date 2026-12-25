@@ -1,0 +1,3 @@
+attribution_id,organization_name,is_producer,is_operator,is_authority,attribution_url,attribution_email
+taza,"Taza (community reference schedule, not the operator's feed)",1,0,0,https://github.com/taza-ae/dubai-metro-gtfs,info@taza.ae
+rta,Roads and Transport Authority (RTA),0,1,1,https://www.rta.ae/,

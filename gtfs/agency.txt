@@ -1,2 +1,2 @@
 agency_id,agency_name,agency_url,agency_timezone,agency_lang
-RTA-DUBAI,Roads and Transport Authority (Dubai) — Reference Feed by Taza,https://taza.ae/open-data/dubai-metro/,Asia/Dubai,en
+RTA,Roads and Transport Authority (RTA),https://www.rta.ae/,Asia/Dubai,en

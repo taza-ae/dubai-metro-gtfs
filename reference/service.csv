@@ -1,0 +1,6 @@
+service_id,routes,days,first_departure,closing_time,published_hours
+METRO_MON_THU_SAT,MRed MGrn,monday tuesday wednesday thursday saturday,05:00,24:00,05:00 to midnight
+METRO_FRI,MRed MGrn,friday,05:00,25:00,05:00 to 01:00 next day
+METRO_SUN,MRed MGrn,sunday,08:00,24:00,08:00 to midnight
+TRAM_MON_SAT,T1,monday tuesday wednesday thursday friday saturday,06:00,25:00,06:00 to 01:00 next day
+TRAM_SUN,T1,sunday,09:00,25:00,09:00 to 01:00 next day
