@@ -1,6 +1,6 @@
 # dubai-metro-gtfs
 
-> A small GTFS feed of the Dubai Metro Red and Green lines and the Dubai Tram: 64 open stations and a reference schedule built from the operating hours the Roads and Transport Authority (RTA) publishes. It is a community reference schedule, not the operator's feed: the departure times are assumed, not RTA's timetable. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+> A small GTFS feed of the Dubai Metro Red and Green lines and the Dubai Tram: 64 open stations and a reference schedule built from the operating hours the Roads and Transport Authority (RTA) publishes. It is a community reference schedule, not the operator's feed: the departure times are assumed, not RTA's timetable. Made by Taza (https://taza.ae). Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 Credit line: Source: Taza (https://taza.ae), dubai-metro-gtfs
 
