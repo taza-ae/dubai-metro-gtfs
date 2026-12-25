@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email,feed_contact_url
+Taza Open Data (Community Reference Schedule - Indicative Headways),https://taza.ae/open-data/dubai-metro/,en,20261225,20271231,2026.12-indicative-headways,info@taza.ae,https://github.com/taza-ae/dubai-metro-gtfs

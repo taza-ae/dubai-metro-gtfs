@@ -1,0 +1,4 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_url,route_color,route_text_color
+MRed,RTA-DUBAI,Red,Dubai Metro Red Line (Centrepoint - Expo 2020 / Life Pharmacy),1,https://taza.ae/open-data/dubai-metro/,E21B22,FFFFFF
+MGrn,RTA-DUBAI,Green,Dubai Metro Green Line (e& - Creek),1,https://taza.ae/open-data/dubai-metro/,009A44,FFFFFF
+T1,RTA-DUBAI,Tram,Dubai Tram (Al Sufouh - Dubai Marina / JBR Loop),0,https://taza.ae/open-data/dubai-metro/,F37021,FFFFFF

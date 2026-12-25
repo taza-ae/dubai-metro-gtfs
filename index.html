@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dubai Metro &amp; Tram Static GTFS Feed (Community Reference) — Taza Open Data</title>
+  <meta name="description" content="Stable direct-download static GTFS feed for Dubai Metro (Red & Green Lines) and Dubai Tram built from verified open station coordinates and alignments.">
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#f8fafc; color:#0f172a; line-height:1.6; }
+    main { max-width:900px; margin:0 auto; padding:32px 20px 56px; }
+    .badge { display:inline-block; background:#fef3c7; color:#92400e; border:1px solid #f59e0b; border-radius:6px; padding:4px 10px; font-size:12px; font-weight:700; }
+    .btn { display:inline-block; background:#0f172a; color:#fff; padding:12px 18px; border-radius:8px; text-decoration:none; font-weight:600; margin:12px 10px 12px 0; }
+    .btn.alt { background:#ffffff; color:#0f172a; border:1px solid #cbd5e1; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin:20px 0; }
+    .card { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:14px; }
+    .card .k { font-size:12px; color:#64748b; text-transform:uppercase; }
+    .card .v { font-size:1.45rem; font-weight:700; }
+    .panel { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:18px; margin:16px 0; }
+    code { background:#f1f5f9; padding:2px 6px; border-radius:4px; font-size:0.9em; }
+    a { color:#1d4ed8; }
+  </style>
+</head>
+<body>
+<main>
+  <span class="badge">Community Reference GTFS · Indicative Headways</span>
+  <h1>Dubai Metro &amp; Tram Static GTFS Feed</h1>
+  <p>Stable, direct-download static GTFS archive covering all <strong>64 open stations</strong> on the Dubai Metro Red Line (both Expo 2020 and Life Pharmacy branches), Dubai Metro Green Line, and Dubai Tram. Built from verified open coordinates and alignments in <a href="https://github.com/taza-ae/dubai-metro">taza-ae/dubai-metro</a>.</p>
+
+  <div>
+    <a class="btn" href="./dubai-metro-gtfs.zip">Download dubai-metro-gtfs.zip (343.0 KB)</a>
+    <a class="btn alt" href="https://taza.ae/open-data/dubai-metro/">Dataset Documentation (taza.ae)</a>
+    <a class="btn alt" href="https://github.com/taza-ae/dubai-metro-gtfs">GitHub Repository</a>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="k">Open Stops</div><div class="v">64</div></div>
+    <div class="card"><div class="k">Routes</div><div class="v">3 (Red, Green, Tram)</div></div>
+    <div class="card"><div class="k">Reference Trips</div><div class="v">2,420</div></div>
+    <div class="card"><div class="k">Stop Times</div><div class="v">60,658</div></div>
+  </div>
+
+  <div class="panel">
+    <h2 style="margin-top:0;font-size:1.1rem;">Why This Static Mirror Exists &amp; Schedule Disclosure</h2>
+    <p>Official RTA GTFS downloads on Data Dubai are served via short-lived signed CDN URLs (600-second validity), which break automated catalog harvesters such as Mobility Database and Transitous. This community reference archive provides a permanent HTTPS endpoint (<code>https://taza-ae.github.io/dubai-metro-gtfs/dubai-metro-gtfs.zip</code>) with verified station coordinates, current 2026 station names (including Arabic <code>translations.txt</code>), and exact branch topologies.</p>
+    <p><strong>Important transparency notice:</strong> Departure times in <code>stop_times.txt</code> represent <em>indicative reference headways</em> (5 min combined Red trunk / 10 min per branch, 8 min Green, 10 min Tram across RTA operating windows) rather than live operational RTA timetables. This is explicitly flagged in <code>feed_info.txt</code> (<code>feed_version=2026.12-indicative-headways</code>).</p>
+  </div>
+
+  <div class="panel">
+    <h2 style="margin-top:0;font-size:1.1rem;">Included GTFS Files</h2>
+    <ul>
+      <li><code>agency.txt</code>, <code>stops.txt</code> (64 stations), <code>routes.txt</code> (MRed, MGrn, T1), <code>calendar.txt</code> (Mon–Thu/Sat, Fri, Sun)</li>
+      <li><code>trips.txt</code> (2,420 trips), <code>stop_times.txt</code> (60,658 rows), <code>feed_info.txt</code>, <code>translations.txt</code> (29 Arabic station names)</li>
+    </ul>
+  </div>
+
+  <p style="font-size:13px;color:#64748b;">Maintained by <a href="https://taza.ae/">Taza</a> (<a href="mailto:info@taza.ae">info@taza.ae</a>) · Source: <a href="https://taza.ae/open-data/dubai-metro/">taza.ae/open-data/dubai-metro/</a> · CC BY 4.0.</p>
+</main>
+</body>
+</html>
