@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-metro-gtfs&utm_content=readme-cover"><img src="img/cover.png" alt="taza.ae open data: a reference GTFS schedule of the Dubai Metro and Tram. The Taza octopus holds a station clock and a timetable over a model metro train and tram." width="100%"></a>
+</p>
+
 # Dubai Metro and Tram: a reference GTFS schedule
 
 A small GTFS feed of the Dubai Metro Red and Green lines and the Dubai Tram: the 64 open stations with the ids, names and
