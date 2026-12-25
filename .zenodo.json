@@ -1,0 +1,46 @@
+{
+  "title": "Dubai Metro and Tram: a reference GTFS schedule",
+  "upload_type": "dataset",
+  "description": "<p>A small GTFS feed of the Dubai Metro Red and Green lines and the Dubai Tram: the 64 open stations with the ids, names and positions of <a href=\"https://github.com/taza-ae/dubai-metro\">dubai-metro</a>, Arabic names for 29 of them, and a schedule built from the operating hours the Roads and Transport Authority (RTA) publishes, with assumed intervals and running times.</p><p>It is a community reference schedule for trying out routing software, teaching GTFS and testing parsers. It is not the operator's feed and not a timetable for passengers; RTA publishes its own GTFS feed on the Dubai Data portal. RTA has not reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "GTFS",
+    "Dubai Metro",
+    "Dubai Tram",
+    "public transport",
+    "Roads and Transport Authority",
+    "reference schedule",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza-ae.github.io/dubai-metro-gtfs/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-metro",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-metro-gtfs. Stations and their positions: Roads and Transport Authority (RTA) open data. If you use this feed in an app, website or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai Metro and Tram: a reference GTFS schedule"
+abstract: >-
+  A small GTFS feed of the Dubai Metro Red and Green lines and the Dubai Tram: the 64 open stations with the ids,
+  names and positions of taza-ae/dubai-metro, Arabic names for 29 of them, and a reference schedule built from the
+  operating hours the Roads and Transport Authority publishes, with assumed intervals and running times. It is a
+  community reference schedule for trying out software and teaching, not the operator's feed and not a timetable
+  for passengers.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-metro-gtfs"
+keywords:
+  - Dubai
+  - GTFS
+  - Dubai Metro
+  - Dubai Tram
+  - public transport
+  - Roads and Transport Authority
+  - reference schedule
+  - open data
